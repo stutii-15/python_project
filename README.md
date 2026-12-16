@@ -1,4 +1,4 @@
 # python_project
 
-This is the python project submitted by the Stuti Bastwade and Pranita Patil.
-Roll no-67 and 66
+This is the python project submitted by the Stuti Bastwade.
+Roll no-67
